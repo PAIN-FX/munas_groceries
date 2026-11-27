@@ -1,0 +1,302 @@
+:root {
+    /* ================= BRAND COLORS ================= */
+    --primary-green: #006B45;
+    --dark-green: #004C32;
+    --deep-green: #003D29;
+    --light-green: #E8F4E8;
+    --soft-green: #F1F7EA;
+    --pale-green: #EAF5D9;
+    --fresh-green: #2E8B45;
+    --badge-green: #1E8A4A;
+
+    /* ================= ORANGE COLORS ================= */
+    --primary-orange: #FF8500;
+    --dark-orange: #E87500;
+    --light-orange: #FFF0D9;
+    --yellow: #FFC928;
+
+    /* ================= BACKGROUND COLORS ================= */
+    --background: #FFFFFF;
+    --page-bg: #FAFCF8;
+    --cream: #F7F8ED;
+    --section-bg: #F5F7EF;
+    --card-bg: #FFFFFF;
+    --input-bg: #FFFFFF;
+    --footer-bg: #003D29;
+
+    /* ================= TEXT COLORS ================= */
+    --text-dark: #1D2925;
+    --text: #333333;
+    --text-light: #666666;
+    --text-muted: #8A9690;
+    --white: #FFFFFF;
+    --black: #000000;
+
+    /* ================= STATUS COLORS ================= */
+    --success: #198754;
+    --error: #E53935;
+    --warning: #F7941D;
+    --info: #2196F3;
+    --price-color: #004C32;
+    --rating-color: #F5A623;
+
+    /* ================= BORDER COLORS ================= */
+    --border: #E0E7E2;
+    --border-light: #EEEEEE;
+    --border-green: #C9E2CF;
+    --border-focus: #006B45;
+
+    /* ================= FONT FAMILIES ================= */
+    --font-primary: Arial, Helvetica, sans-serif;
+    --font-heading: Arial, Helvetica, sans-serif;
+
+    /* ================= FONT SIZES ================= */
+    --font-xs: 0.7rem;
+    --font-sm: 0.8rem;
+    --font-base: 1rem;
+    --font-md: 1.1rem;
+    --font-lg: 1.25rem;
+    --font-xl: 1.5rem;
+    --font-2xl: 2rem;
+    --font-3xl: 2.8rem;
+
+    /* Responsive heading size */
+    --hero-title-size: clamp(2rem, 4vw, 3.5rem);
+    --section-title-size: clamp(1.3rem, 2vw, 1.8rem);
+
+    /* ================= FONT WEIGHTS ================= */
+    --font-normal: 400;
+    --font-medium: 500;
+    --font-semibold: 600;
+    --font-bold: 700;
+
+    /* ================= SPACING ================= */
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 20px;
+    --space-6: 24px;
+    --space-8: 32px;
+    --space-10: 40px;
+    --space-12: 48px;
+
+    /* ================= BORDER RADIUS ================= */
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 16px;
+    --radius-xl: 22px;
+    --radius-pill: 50px;
+    --radius-circle: 50%;
+
+    /* ================= BOX SHADOWS ================= */
+    --shadow-sm:
+        0 2px 6px rgba(0, 0, 0, 0.05);
+
+    --shadow-md:
+        0 4px 12px rgba(0, 0, 0, 0.08);
+
+    --shadow-lg:
+        0 10px 25px rgba(0, 0, 0, 0.10);
+
+    --shadow-card:
+        0 2px 8px rgba(0, 0, 0, 0.06);
+
+    --shadow-hover:
+        0 8px 20px rgba(0, 107, 69, 0.14);
+
+    /* ================= LAYOUT ================= */
+    --container-width: 1440px;
+    --page-padding: 3%;
+    --header-height: 75px;
+    --section-gap: 24px;
+    --grid-gap: 16px;
+
+    /* ================= TRANSITIONS ================= */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.5s ease;
+
+    /* ================= ANIMATIONS ================= */
+    --hover-lift: translateY(-4px);
+    --hover-small-lift: translateY(-2px);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f9f1;
+    color: #243b2a;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 6%;
+    background: #ffffff;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h2 {
+    color: #228b22;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #344b38;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #269b46;
+}
+.exact{
+      border-bottom: 2px solid var(--dark-green);
+}
+
+header button {
+    background: #228b22;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+/* Deals Hero */
+.deals-hero {
+    text-align: center;
+    padding: 85px 20px;
+    color: white;
+     background:var(--primary-green);
+    /* background: linear-gradient(135deg, #14532d, #22a447, #9bdc65); */
+}
+
+.deals-hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.deals-hero p {
+    font-size: 18px;
+}
+
+/* Deals Section */
+.deals-section {
+    padding: 55px 6%;
+}
+
+.deals-section h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 35px;
+    color: var(--primary-green);
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.product-card {
+    position: relative;
+    background: white;
+    padding: 18px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.product-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    margin-bottom: 12px;
+}
+
+.old-price {
+    color: #888;
+    text-decoration: line-through;
+    margin-bottom: 5px;
+}
+
+.new-price {
+    color: #18863a;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.product-card p:not(.old-price):not(.new-price) {
+    color: #e26a28;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.product-card button {
+    background: var(--primary-green);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    width: 100%;
+    transition: 0.3s;
+}
+
+.product-card button:hover {
+    background: #145c2b;
+}
+
+/* Footer */
+footer {
+    background: #153d25;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .deals-hero h1 {
+        font-size: 32px;
+    }
+}

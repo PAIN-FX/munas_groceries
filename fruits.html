@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Fruits</title>
+      <link rel="stylesheet" href="fruits.css">
+</head>
+<body>
+      <header>
+            <div class="box1">
+                  <div class="brand"> 
+                        <img src="./fruits/logo.jpg" alt="" height="50px" width="50px">
+                        <section class="brand_name">
+                              <h1>Muna's </h1>
+                              <span>grocery & more</span>
+                        </section>
+                  </div>
+            
+                  <section class="header_search">
+                        <input type="search" name="searchbox" placeholder="Search for fresh produce,food,essentials.." id="">
+                        <img src="./svgs/search-svgrepo-com.svg" alt="" height="20px" width="20px">
+                  </section>
+
+                  <div class="header_navigation">
+                        <button type="button"  class="account-tBtn" id="acctBtn"><img src="./svgs/account-svgrepo-com.svg" alt="ser" height="20px" width="20px">Account</button>
+                        <button type="button"><img src="./svgs/love-svgrepo-com.svg" alt="ser" height="20px" width="20px">Wishlist</button>
+                        <button type="button"><img src="./svgs/truck-solid-full.svg" alt="ser" height="20px" width="20px">Orders</button>
+                        <button type="button" class="cartBtn" id="cartBtn"><img src="./svgs/cart-shopping-solid-full.svg" alt="cart" height="20px" width="20px">Cart</button>
+                  </div>
+            </div>
+
+            <!-- =============== ACCOUNT DROPDOWN =============== -->
+            <div id="acctDrop" class="acct-drop">
+
+                  <div class="acct-settings">
+                        <span class="acct-sett">
+                              <h4>Account Settings</h4>
+                              <h6>Manage your groceries profile</h6>
+                        </span>
+
+                        <button type="button" id="profileEixt" class="profile-exit">X</button>
+                  </div>
+
+
+                  <!-- profile items are here  -->
+                  <div class="profile-content">
+                        <div class="your-profile" id="yourProfile">
+                              <div class="img-cont">
+                                    <img src="./svgs/account-svgrepo-com.svg" alt="" height="20px" width="20px">
+                              </div>
+                              <section class="profile-bar">
+                                    <h4>Your Profile</h4>
+                                    <span>Change your name,email and <br> profile picture.</span>
+                              </section>
+
+                              <button type="button">></button>
+                        </div>
+
+                        <div class="profile-apperance" id="profileApperance"> 
+                              <div class="img-cont">
+                                    <img src="#" alt="" height="20px" width="20px">
+                              </div>
+                              <section class="Apperance-bar">
+                                    <h4>Apperance</h4>
+                                    <span>Change background,light mode or <br> dark mode.</span>
+                              </section>
+
+                              <button type="button">></button>
+                        </div>
+
+                        <div class="profile-delivery" id="profilelDelivery">
+                              <div class="img-cont">
+                                    <img src="./svgs/location-dot-solid-full.svg" alt="" height="20px" width="20px">
+                              </div>
+                              <section class="delivery-bar">
+                                    <h4>Delivery Details</h4>
+                                    <span>Update delivery address and <br> phone number.</span>
+                              </section>
+
+                              <button type="button">></button>
+                        </div>
+
+                        <div class="profile-notification" id="profileNotification">
+                              <div class="img-cont">
+                                    <img src="" alt="notification" height="20px" width="20px">
+                              </div>
+                              <section class="notification-bar">
+                                    <h4>Notification Details</h4>
+                                    <span>Update delivery address and <br> phone number.</span>
+                              </section>
+
+                              <button type="button">></button>
+                        </div>
+                         
+                        <div class="profile-logout" id="profileLogout">
+                              <div class="img-cont">
+                                    <img src="#" alt="logout" height="20px" width="20px">
+                              </div>
+                              <section class="logout-bar">
+                                    <h4>Log Out</h4>
+                                    <span>Sign out of the users account.</span>
+                              </section>
+
+                              <button type="button">></button>
+                        </div>
+                  </div>
+
+            </div>
+
+            <div id="cartDrop" class="cart-drop">
+                  <div class="your-cart">
+                        <span>Your Cart <strong id="count" class="count">(0)</strong></span>
+                        <button type="button" id="exit" class="exit"> X</button>
+                  </div>
+                  <div class="cart-content">
+                      <!-- Cart items will appear here later -->  
+                  </div>
+
+                  <div id="calculation" class="calculation">
+                        <div class="subtotal"><span class="active">Subtotal</span><strong>₦21,700</strong></div>
+                        <div class="delivery"><span class="active">Delivery Fee</span><strong>₦21,700</strong></div>
+                        <div class="total"><span class="active">Total</span><strong>₦21,700</strong></div>
+                  </div>
+                  <button type="button">Proced to checkout →</button>
+            </div>
+ 
+            <!-- ==========================================BOX2======================================== -->
+            
+            <div class="box2">
+                  <section class="categories">
+                        <button> All Categories</button>
+
+                        <div>
+                              <a href="./fruits.html" class="exact" >Home</a> 
+                              <a href="./shop.html">Shop</a>
+                              <a href="./deals.html">Deals</a>
+                              <a href="./about.html">About</a>
+                              <a href="./contact.html">Contact</a>
+                        </div>
+
+                  </section>
+                  
+                  <section class="location">
+                        <img src="./svgs/location-dot-solid-full.svg" alt="location" height="30px" width="30px">
+                        <section>
+                              <span>Deliver To</span>
+                              <h2>Dugbe,Ibadan <img src="./svgs/check-solid-full.svg" alt="img" height="20px" width="20px"></h2>
+                        </section>
+                  </section>
+            </div>
+      </header>
+
+
+      <!-- ===================================================BODY======================================= -->
+
+
+      <section class="top_text">
+            <span> FRESH .  HEALTH  .  ORGANIC </span>
+            <h1>
+                  Fresh Groceries <br>
+                  Delivered to <br>
+                  Your Doorstep
+            </h1>
+            <p>
+                  Quality products, affordable prices, <br>
+                  convenient shopping - all in one place.
+            </p>
+
+            <div class="searchbox">
+                  <input type="search" name="searchbox" placeholder="Search for products.." id="">
+                  <img src="./svgs/search-svgrepo-com.svg" alt="" height="20px" width="20px">
+                  <button>Shop Now </button>
+            </div>
+
+            
+      </section>
+      <!-- =======================the svgs ================================= -->
+
+
+      <section class="guard">
+                  <div>
+                        <img src="./svgs/secure-shield-password-protect-safe-svgrepo-com.svg" alt=""  height="30px" width="30px">
+                         <h3>Fresh & Quality <br>Products</h3>
+                  </div>
+                  <div>
+                        <img src="./svgs/truck-solid-full.svg" alt=""  height="30px" width="30px">
+                         <h3>Fast & Reliable <br>Delivery</h3>
+                  </div>
+                  <div>
+                        <img src="./svgs/payment-card-svgrepo-com.svg" alt=""  height="30px" width="30px">
+                         <h3>Secure <br>Payments</h3>
+                  </div>
+                  <div>
+                        <img src="./svgs/support-svgrepo-com.svg" alt=""  height="30px" width="30px">
+                         <h3>24/7 <br>Support</h3>
+                  </div>
+      </section>
+
+
+      <!-- ======================== SHOP BY CATEGORIES ========================== -->
+
+<section class="box4">
+
+    <div class="writing">
+        <h2>Everything You Need , All in One place</h2>
+        <button>View all →</button>
+    </div>
+
+    <section class="cards">
+
+        <div class="no1">
+            <img src="./fruits/vegitable.jpg" alt="Fresh Fruits and Vegetables">
+            <h3>Fresh <br> Fruits & Vegetables</h3>
+        </div>
+
+        <div class="no2">
+            <img src="./fruits/diarys.jpg" alt="Dairy and Eggs">
+            <h3>Dairy & <br> Eggs</h3>
+        </div>
+
+        <div class="no3">
+            <img src="./fruits/bakery.jpg" alt="Bakery">
+            <h3>Bakery & <br> Bread</h3>
+        </div>
+
+        <div class="no4">
+            <img src="./fruits/meat and seafood.jpg" alt="Meat and Seafood">
+            <h3>Meat & <br> Seafood</h3>
+        </div>
+
+        <div class="no5">
+            <img src="./fruits/pantry.jpg" alt="Pantry Staples">
+            <h3>Pantry <br> Staples</h3>
+        </div>
+
+        <div class="no6">
+            <img src="./fruits/snacks.jpg" alt="Snacks and Beverages">
+            <h3>Snacks & <br> Beverages</h3>
+        </div>
+
+        <div class="no7">
+            <img src="./fruits/household.jpg" alt="Household">
+            <h3>Household</h3>
+        </div>
+
+        <div class="no8">
+            <img src="./fruits/personalcare.jpg" alt="Personal Care">
+            <h3>Personal <br> Care</h3>
+        </div>
+
+    </section>
+
+</section>
+
+
+      <!-- ===========================3 BIG DIV=================================-->
+
+
+      <section class="promo">
+            <!-- <marquee behavior="" direction=""> -->
+
+                  <div class="promo1">
+                        <h2>Fesh Fruits <br> Up to 30% off!</h2>
+                        <div class="promo1b">
+                              <button>Shop Now</button>
+                        </div>
+                  </div>
+
+                  <div  class="promo2">
+                        <h2>Daily Low Price <br>Better Products <br>Everyday </h2>
+                        <div class="promo2b">
+                              <button>Shop Now</button>
+                        </div>
+                  </div>
+
+                  <div  class="promo3">
+                        <h2>Organic Products<br> Pure & Natural</h2>
+
+
+                        <div class="promo3b">
+                              <button>Shop Now</button>
+                        </div>
+                  </div>
+            <!-- </marquee> -->
+      </section>
+
+      <!-- =============================Popular Products======================== -->
+
+
+      <!-- <section class="popular_products">
+            <div class="popular_products_con1">
+                  <section class="products_heading">
+                        <h2>Popular Products</h2>
+                  </section>
+
+                  <section class="products_filter">
+                        <button>All</button>
+                        <button>Fruits</button>
+                        <button>Vegetables</button>
+                        <button>Diary</button>
+                        <button>Bakery</button>
+                        <button>Snacks</button>
+                        <button>Beverages</button>
+                        <button>More →</button>
+                  </section>
+            </div> -->
+
+<!-- =========================================popular_products_cont2============================= -->
+
+
+
+            <!-- <section class="popular_products_cont2">
+                  <div class="product_1">
+                        <img src="./fruits/banana .jpg" alt="product" height="100px" width="100px">
+                        <h3>Fresh Bananas</h3>
+                        <span>1kg <br>⭐ 4.8(120)<br>₦1.,79</span>
+
+                        <section>
+                              <button>Add to Cart</button>
+                        </section>
+                        
+                  </div>
+
+
+                  <div class="product_2">
+                        <img src="./fruits/Organic Product.PNG" alt="product" height="100px" width="100px">
+                        <h3>Organic Spinach</h3>
+                        <span>500g <br>⭐ 4.8(120)<br>₦.,79</span>
+
+                        <section>
+                              <button>Add to Cart</button>
+                        </section>
+                        
+                  </div>
+
+
+                  <div class="product_3">
+                        <img src="./fruits/red apple.jpg" alt="product" height="100px" width="100px">
+                        <h3>Red Apples</h3>
+                        <span>1kg <br>⭐ 4.8(120)<br>₦1.,79</span>
+
+                        <section>
+                              <button>Add to Cart</button>
+                        </section>
+                        
+                  </div>
+
+
+                  <div class="product_4">
+                        <img src="./fruits/milk.jpg" alt="product" height="100px" width="100px">
+                        <h3>Fresh Milk</h3>
+                        <span>1kg <br>⭐ 4.8(120)<br>₦1.,79</span>
+
+                        <section>
+                              <button>Add to Cart</button>
+                        </section>
+                        
+                  </div>
+
+
+                  <div class="product_5">
+                        <img src="./fruits/brown bread.jpg" alt="product" height="100px" width="100px">
+                        <h3>Brown Bread</h3>
+                        <span>1kg <br>⭐ 4.8(120)<br>₦1.,79</span>
+
+                        <section>
+                              <button>Add to Cart</button>
+                        </section>
+                        
+                  </div>
+
+                  <div class="product_6">
+                        <img src="./fruits/banana .jpg" alt="product" height="100px" width="100px">
+                        <h3>Fresh Bananas</h3>
+                        <span>1kg <br>⭐ 4.8(120)<br>₦1.,79</span>
+
+                        <section>
+                              <button>Add to Cart</button>
+                        </section>
+                        
+                  </div>
+
+                  
+            </section> -->
+
+
+<!-- ============================POPULAR_PRODUCT_CONT3============================= -->
+<!-- 
+            <section class="popular_products_cont3"> 
+                  <div class="product_7">
+                        <img src="./fruits/meat and seafood.jpg" alt="product" height="100px" width="100px">
+                        <h3>Chicken Breast</h3>
+                        <span>1kg <br>⭐ 4.8(120)<br>₦1.,79</span>
+
+                        <section>
+                              <button>Add to Cart</button>
+                        </section>
+                        
+                  </div>
+
+
+                  <div class="product_8">
+                        <img src="./fruits/youghout.jpg" alt="product" height="100px" width="100px">
+                        <h3>Greek Yogurt</h3>
+                        <span>500g <br>⭐ 4.8(120)<br>₦.,79</span>
+
+                        <section>
+                              <button>Add to Cart</button>
+                        </section>
+                        
+                  </div>
+
+
+
+                  <div class="product_9">
+                        <img src="./fruits/granola.jpg" alt="product" height="100px" width="100px">
+                        <h3>Granola mix</h3>
+                        <span>1kg <br>⭐ 4.8(120)<br>₦1.,79</span>
+
+                        <section>
+                              <button>Add to Cart</button>
+                        </section>
+                        
+                  </div>
+
+
+                  <div class="product_10">
+                        <img src="./fruits/orange.jpg" alt="product" height="100px" width="100px">
+                        <h3>Oranges</h3>
+                        <span>1kg <br>⭐ 4.8(120)<br>₦1.,79</span>
+
+                        <section>
+                              <button>Add to Cart</button>
+                        </section>
+                        
+                  </div>
+
+
+                  <div class="product_11">
+                        <img src="./fruits/eegs.jpg" alt="product" height="100px" width="100px">
+                        <h3>Organic Eggs</h3>
+                        <span>1kg <br>⭐ 4.8(120)<br>₦1.,79</span>
+
+                        <section>
+                              <button>Add to Cart</button>
+                        </section>
+                        
+                  </div>
+
+                   <div class="product_12">
+                        <img src="./fruits/banana .jpg" alt="product" height="100px" width="100px">
+                        <h3>Fresh Bananas</h3>
+                        <span>1kg <br>⭐ 4.8(120)<br>₦1.,79</span>
+
+                        <section>
+                              <button>Add to Cart</button>
+                        </section>
+                        
+                  </div>
+
+                  
+            </section>
+
+
+      </section>  -->
+
+
+      <!-- ============================= DAILY FRESH DEALS===========================-->
+
+
+      <!-- <section class="daily_fresh_deals">
+            <h1>Daily Fresh Deals</h1>
+            <h4>Save more on your favourite poducts.</h4>
+            <div><button>Shop Deals →</button></div>
+      </section> -->
+
+
+      <section>
+            <!-- ===========part 1============== -->
+            <!-- <div>
+                  <h3>Why choose munas's farm ?</h3>
+
+                  <p>
+                        We makw grocery shopping simpkle,affordable <br>
+                        and convienient,so you can focus on what <br>
+                        matters most.
+                  </p>
+
+                  <a href="#">Learn More → </a>
+            </div> -->
+            <!-- ===============part 2================ -->
+            
+      </section>
+
+      <!-- =============footer================= -->
+     <footer class="site-footer">
+    <div class="footer-brand">
+        <img src="./fruits/logo.jpg" alt="Antioxor logo">
+        <div>
+            <h2>Antioxor</h2>
+            <span>grocery & more</span>
+        </div>
+    </div>
+
+    <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#">Home</a>
+        <a href="#">Shop</a>
+        <a href="#">Deals</a>
+        <a href="#">About Us</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <p>Freshness · Quality · Convenience</p>
+    <small>© 2026 . All rights reserved. munas's project</small>
+</footer>
+
+      <script src="./fruits.js"></script>
+</body>
+</html>

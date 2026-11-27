@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Muna's Farm</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+    <header>
+        <h2>Muna's Farm</h2>
+
+        <nav>
+            <a href="fruits.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="deals.html">Deals</a>
+            <a href="about.html">About</a>
+            <a href="contact.html"class="exact">Contact</a>
+        </nav>
+
+        <button id="cartBtn">Cart (<span id="count">0</span>)</button>
+    </header>
+
+    <main>
+        <section class="contact-hero">
+            <h1>Contact Us</h1>
+            <p>Have a question? We would love to hear from you.</p>
+        </section>
+
+        <section class="contact-content">
+
+            <div class="contact-info">
+                <h2>Get in Touch</h2>
+                <p>Contact Muna's Farm for enquiries about our products and offers.</p>
+
+                <p><strong>Email:</strong> <a href="mailto:">munas'groceries@gmail.com</a> </p>
+                <p><strong>Phone:</strong> <a href="tel:+234-814-781-7187">+234-814-781-7187</a></p>
+                <p><strong>Address:</strong> unity estate lekki epe express way</p>
+            </div>
+
+            <div class="contact-form">
+                <h2>Send Us a Message</h2>
+
+                <form id="contactForm">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name"
+                           placeholder="Enter your full name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="Enter your email" required>
+
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject"
+                           placeholder="Enter message subject" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5"
+                              placeholder="Write your message here"
+                              required></textarea>
+
+                    <button type="submit">Send Message</button>
+                </form>
+
+                <p id="popMessage"></p>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Muna's Farm. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
